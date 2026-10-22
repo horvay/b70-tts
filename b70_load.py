@@ -1,4 +1,4 @@
-"""Safe model loading on the Intel Arc Pro B70 (xe), shared by every torch-XPU loader (b70-tts, ~/ai/clips voice-library).
+"""Safe model loading on the Intel Arc Pro B70 (xe), shared by every torch-XPU loader (b70-tts and other projects).
 
 to_dev_chunked(module, dev): module.to(dev) with every host->device copy split into <= 32 MiB pieces. A large single
 copy (Fish's 800 MiB embedding) is pinned as userptr by the Level Zero runtime; under host memory reclaim the xe
