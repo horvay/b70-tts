@@ -1,5 +1,8 @@
 # Fish S2 Pro and Qwen3-TTS on an Intel Arc Pro B70
 
+> **Moved:** this code now lives in [horvay/b70](https://github.com/horvay/b70) under [`tts/`](https://github.com/horvay/b70/tree/main/tts), with its full history. This repository is kept read-only so pinned commits still install; new work goes to horvay/b70.
+
+
 Voice design and voice cloning on one Intel Arc Pro B70 (Battlemage, 32 GB, `xe` driver) under Linux, with
 PyTorch 2.11 XPU and no CUDA anywhere. Qwen3-TTS 1.7B designs a voice from a text description, and Fish Audio
 S2 Pro (4.6B) clones it to read a script of lines from a TSV. Both models are decode-loop bound, so this repo is
